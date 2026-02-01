@@ -1,5 +1,30 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+*{
+padding: 0;
+margin: 0;;
+
+}
+
+
+
 
 body{
-    background: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    margin: 100px;
+}
+
+#excuse{
+    margin-top: 40px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+h1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font: size 30%;
+
 }
